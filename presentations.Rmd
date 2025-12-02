@@ -1,11 +1,18 @@
 ---
 title: "Presentations & Posters"
 ---
-#### 2024
+
+Talk: **Medium und Register als Einflussfaktoren intra-individueller Variation** (Kolloquium Autorschaft und individueller Sprachgebrauch), 14.11.2025, Bochum, Germany.
+
+Talk: **Cross-Linguistic Evidence for Modal Particles as Signals in Discourse** (Modal Particles: Cross-Linguistic Perspectives and Multimodal Analysis), 26.09.2025, Venice, Italy.
+
+Poster: **Experimental Evidence for Modal Particles as Signals in Discourse** (XPrag), 19.09.2025, Cambridge, UK.
+
+Poster: **Pragmatic Makers as Signals in Discourse: The Case of German Modal Particles** (LinPin), 02.09.2025 Münster, Germany.
+
+Talk: **Modalpartikeln und Diskursrelationen** (Linguistischer Arbeitskreis Bochum), 30.04.2025, Bochum, Germany.
 
 Talk: **Modal Particles as Markers in Discourse** (Discourse Markers: Markers in Discourse and Markers on Discourse), 22.06.2024, Metz, France.
-
-#### 2023
 
 Talk: **Modal Particles and their Interaction with Discourse** (Experimental Linguistic Talks Utrecht
 University), 30.10.2023, Utrecht, Netherlands.
@@ -13,13 +20,11 @@ University), 30.10.2023, Utrecht, Netherlands.
 Poster: **Building a Parallel Discourse-annotated Multimedia Corpus**, with Shahmohammadi, S.,
 Scheffler, T. & Stede, M. (CMC-Corpora Conference), 14.09.2023, Mannheim, Germany.
 
-Poster: **Expressing certainty and attitude in Czech and German**, with Marsík, A. (International Contrastive Linguistics Conference 2023), Mannheim, Germany.
+Poster: **Expressing certainty and attitude in Czech and German**, with Marsík, A. (International Contrastive Linguistics Conference 2023), 20.07.2023, Mannheim, Germany.
 
 Poster: **Influence of German modal particles on the perception of discourse relations** (Jahrestagung der DGfS), 09.03.2023, Köln, Germany.
 
 Talk: **QUD Structure as Discourse Structure: Segmentation, Labelling, and Genre Characteristics of longer Texts**, with Deck, O. & Scheffler, T. (QUD-Anno Challenge), 23.02.2023, online.
-
-#### 2022
 
 Talk: **Modal Particles as Markers of Style, Medium, and Register**, with Scheffler, T. & Kern, L.-A.
 (Workshop on Metaphors and stance markers in register variation, MeStaR), 16.06.22, Berlin,
